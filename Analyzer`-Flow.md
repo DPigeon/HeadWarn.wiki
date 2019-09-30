@@ -15,3 +15,5 @@ If the application gets a response where there are no dots or less dots than nee
 
 1. Have no face in the picture OR
 2. The person fell asleep since his face may be down on the frame of the picture.
+
+Therefore, with all this information, the analyzer sends a response back to the mobile application with the proper answer from the analyzer.
